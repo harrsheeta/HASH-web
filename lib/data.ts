@@ -45,7 +45,6 @@ export const boardSections: BoardSection[] = [
       { url: "https://www.instagram.com/reel/DLpRL5FxgHe/", thumbnail: "/thumbnails/DLpRL5FxgHe.jpg", title: "Talking Head — Instagram Reel", meta: "Instagram Reel", tag: "Talking Head", platform: "Instagram", orientation: "portrait" },
       { id: "0QedWHb3ZEI", url: yt("0QedWHb3ZEI"), title: "Govt Internships — Short", meta: "HashGonWeed", tag: "Talking Head", platform: "YouTube", orientation: "portrait" },
       { id: "HdvBYK65nTg", url: yt("HdvBYK65nTg"), title: "BigLeap Project", meta: "HeyGen AI", tag: "HeyGen", platform: "YouTube", orientation: "portrait" },
-      { url: "https://www.instagram.com/reel/Dbsxmi0x4cL/", thumbnail: "/thumbnails/Dbsxmi0x4cL.jpg", title: "Talking Head — Instagram Reel", meta: "Instagram Reel", tag: "Talking Head", platform: "Instagram", orientation: "portrait" },
     ],
   },
   {
