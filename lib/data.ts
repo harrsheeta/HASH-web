@@ -28,7 +28,7 @@ export const boardSections: BoardSection[] = [
     videos: [
       { id: "zRBjDdCRpZs", url: yt("zRBjDdCRpZs"), title: "Jet Airways’ ₹1,450 Crore Blunder | Why Was It So Expensive to Run?", meta: "Anurag Bansal", tag: "Case Study", platform: "YouTube", orientation: "landscape" },
       { id: "bVti-ykKf8o", url: yt("bVti-ykKf8o"), title: "Week in Life | Running a Multi-Million Dollar Company", meta: "Ayush Wadhwa", tag: "Vlog", platform: "YouTube", orientation: "landscape" },
-      { id: "wBMUyKGgKO8", url: yt("wBMUyKGgKO8"), title: "How Milky Mist Built a ₹11,000 Crore Dairy Business Without Selling Milk", meta: "Anurag Bansal", tag: "Talking Head", platform: "YouTube", orientation: "landscape" },
+      { id: "at8pz2XJtPg", url: yt("at8pz2XJtPg"), title: "How Rockstar Got PAID to Make the World Wait For GTA 6!", meta: "Anurag Bansal", tag: "Talking Head", platform: "YouTube", orientation: "landscape" },
       { id: "WyebWTr93kA", url: yt("WyebWTr93kA"), title: "How Dhurandhar Exposed PVR's Biggest Problem", meta: "Anurag Bansal", tag: "Case Study", platform: "YouTube", orientation: "landscape" },
       { id: "2g0caV093qk", url: yt("2g0caV093qk"), title: "Samay Raina & Balraj Test Their Knowledge | What The Buck Ep. 1", meta: "Anshuman Sharma", tag: "Game Show", platform: "YouTube", orientation: "landscape" },
       { id: "TXEVUiclcMI", url: yt("TXEVUiclcMI"), title: "How He Built a ₹7Cr+ Corpus At The Age Of 35?", meta: "PowerUp Money", tag: "Podcast", platform: "YouTube", orientation: "landscape" },
