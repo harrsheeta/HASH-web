@@ -893,6 +893,14 @@ a.client-chip:hover {
   color: var(--muted);
 }
 
+.client-subs {
+  margin-top: 6px;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
 .yt-link {
   margin-top: 8px;
   font-family: var(--font-mono), monospace;
