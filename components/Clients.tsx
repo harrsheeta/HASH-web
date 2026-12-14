@@ -23,6 +23,7 @@ export default function Clients() {
               <div className="client-mark">{c.img ? <img src={c.img} alt="" /> : c.name.charAt(0)}</div>
               <h5>{c.name}</h5>
               <p>{c.role}</p>
+              {c.subs && <span className="client-subs">{c.subs} subscribers</span>}
               {c.link && <span className="yt-link">▶ YouTube ↗</span>}
             </>
           );

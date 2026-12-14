@@ -78,14 +78,16 @@ export type Client = {
   role: string;
   img: string | null;
   link: string | null;
+  subs?: string; // YouTube subscriber count, as shown on the channel
 };
 
 export const clients: Client[] = [
-  { name: "Anurag Bansal", role: "YouTube Partner", img: "/clients/anurag_bansal.jpg", link: "https://www.youtube.com/@ByAnuragBansal" },
-  { name: "Anshuman Sharma", role: "YouTube Partner", img: "/clients/anshuman_sharma.jpg", link: "https://www.youtube.com/@anshumanfinance" },
-  { name: "Sciastra", role: "YouTube Partner", img: "/clients/sciastra.jpg", link: "https://www.youtube.com/@SciAstra" },
-  { name: "PowerUp Money", role: "YouTube Partner", img: "/clients/powerup_money.jpg", link: "https://www.youtube.com/@PowerUpMoney" },
-  { name: "Owled Media", role: "YouTube Partner", img: "/clients/owled_media.jpg", link: "https://www.youtube.com/@owledmedia9296" },
+  { name: "Anurag Bansal", role: "YouTube Partner", subs: "312K", img: "/clients/anurag_bansal.jpg", link: "https://www.youtube.com/@ByAnuragBansal" },
+  { name: "Anshuman Sharma", role: "YouTube Partner", subs: "939K", img: "/clients/anshuman_sharma.jpg", link: "https://www.youtube.com/@anshumanfinance" },
+  { name: "Sciastra", role: "Corporate Partner", subs: "350K", img: "/clients/sciastra.jpg", link: "https://www.youtube.com/@SciAstra" },
+  { name: "PowerUp Money", role: "YouTube Partner", subs: "231K", img: "/clients/powerup_money.jpg", link: "https://www.youtube.com/@PowerUpMoney" },
+  { name: "Owled Media", role: "Agency Partner", subs: "846", img: "/clients/owled_media.jpg", link: "https://www.youtube.com/@owledmedia9296" },
+  { name: "Fries Media", role: "Agency Partner", subs: "66", img: "/clients/fries_media.jpg", link: "https://www.youtube.com/@fries_media" },
   { name: "Media House.Co", role: "Video Partner", img: null, link: null },
 ];
 
