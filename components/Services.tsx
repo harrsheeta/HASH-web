@@ -3,12 +3,17 @@ import ServiceVideo from "@/components/ServiceVideo";
 import Reveal from "@/components/Reveal";
 import { contact } from "@/lib/data";
 
-const services = [
+const services: { title: string; description: string; video?: string; poster?: string; youtubeId?: string }[] = [
   {
     title: "AI Visuals",
     description: "From a rough idea to a world worth watching. Cinematic AI visuals shaped around your brand, your story, and the feeling you want to leave behind.",
     video: "ai-visuals-cafe.mp4",
     poster: "ai-visuals-cafe-poster.jpg",
+  },
+  {
+    title: "Motion Graphics",
+    description: "Turn complex stories into visuals people remember. Data, maps, article call-outs and kinetic type animated to carry an explainer from first frame to last.",
+    youtubeId: "zRBjDdCRpZs",
   },
   {
     title: "Brand Intros",
@@ -54,7 +59,7 @@ export default function Services() {
               </header>
               <div className="service-card-body">
                 <div className="service-media">
-                  <ServiceVideo video={service.video} poster={service.poster} title={service.title} />
+                  <ServiceVideo video={service.video} poster={service.poster} youtubeId={service.youtubeId} title={service.title} />
                 </div>
                 <div className="service-copy">
                   <h3 id={`service-${index}`}>{service.title}</h3>
