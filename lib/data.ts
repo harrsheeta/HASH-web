@@ -78,7 +78,8 @@ export type Client = {
   role: string;
   img: string | null;
   link: string | null;
-  subs?: string; // YouTube subscriber count, as shown on the channel
+  subs?: string; // Subscriber / follower count, as shown on the profile
+  platform?: "YouTube" | "Instagram"; // defaults to YouTube
 };
 
 export const clients: Client[] = [
@@ -88,6 +89,7 @@ export const clients: Client[] = [
   { name: "PowerUp Money", role: "YouTube Partner", subs: "231K", img: "/clients/powerup_money.jpg", link: "https://www.youtube.com/@PowerUpMoney" },
   { name: "Owled Media", role: "Agency Partner", subs: "846", img: "/clients/owled_media.jpg", link: "https://www.youtube.com/@owledmedia9296" },
   { name: "Fries Media", role: "Agency Partner", subs: "66", img: "/clients/fries_media.jpg", link: "https://www.youtube.com/@fries_media" },
+  { name: "Pradhumn Chaturvedi", role: "Instagram Partner", subs: "231K", platform: "Instagram", img: "/clients/pradhumn_chaturvedi.jpg", link: "https://www.instagram.com/pradhumn.chaturvedii/" },
   { name: "Media House.Co", role: "Video Partner", img: null, link: null },
 ];
 
